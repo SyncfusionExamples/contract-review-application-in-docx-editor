@@ -11,8 +11,6 @@ This sample demonstrates how to compare two Word documents side by side using th
 
 ## How to Run the Application
 
-Since this sample is built on plain HTML and JavaScript (ES5), no build tools or package installation are required.
-
 ### Configuration
 
 No additional configuration is required.
@@ -32,6 +30,8 @@ var serviceUrl = 'http://localhost:62870/api/documenteditor/'; //only for demo p
 2. Build and run the application:
         `dotnet build`
         `dotnet run`
+
+#### Client side
 
 Open `index.html` from the `Side-by-Side-Comparison` folder in a browser. Alternatively, serve the folder with any static file server (such as Visual Studio Code **Live Server**) and browse to the hosted page.
 
